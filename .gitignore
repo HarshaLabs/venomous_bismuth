@@ -1,0 +1,29 @@
+# Model weights & checkpoints
+Qwen2.5-Coder-3B*/
+*.safetensors
+*.bin
+*.pt
+*.gguf
+
+# Datasets & formatted data
+*-data/
+*.jsonl
+*.parquet
+*.arrow
+
+# Training outputs & logs
+outputs/
+results/
+wandb/
+logs/
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
